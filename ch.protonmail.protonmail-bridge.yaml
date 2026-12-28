@@ -179,8 +179,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/ProtonMail/proton-bridge
-        tag: v3.27.2
-        commit: 3e9f85aa3c676a573b64b1d90829970ded26dbfa
+        tag: v3.27.3
+        commit: 4bc8b5de314532a03d5a02fedbed919adb8740eb
         disable-submodules: true
         x-checker-data:
           type: json
